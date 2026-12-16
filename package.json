@@ -46,6 +46,10 @@
     "vitest": "^4.1.11"
   },
   "overrides": {
-    "@vitest/mocker": "^4.1.12"
+    "@vitest/mocker": "^4.1.12",
+    "cross-spawn": "^7.1.2",
+    "js-yaml": "^4.3.3",
+    "undici": "^7.30.5",
+    "vite": "^8.3.8"
   }
 }
